@@ -1,0 +1,15 @@
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/model/TemporaryEmployee.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/model/Employee.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/service/EmployeeService.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/service/PerformanceReportService.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/model/PerformanceMetrics.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/repository/InMemoryDepartmentRepository.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/model/Department.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/repository/EmployeeRepository.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/repository/InMemoryEmployeeRepository.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/service/DepartmentService.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/model/PermanentEmployee.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/repository/DepartmentRepository.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/CompuWorkHRApplication.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/ui/ConsoleUI.java
+/Users/jdelarosa/Desktop/scripts/tarea/compuwork-hr-system/src/main/java/com/compuwork/hr/model/PerformanceReport.java

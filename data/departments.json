@@ -1,0 +1,31 @@
+[ {
+  "departmentId" : "HR",
+  "name" : "Recursos Humanos",
+  "description" : "Departamento de Gestión de Recursos Humanos",
+  "managerId" : "EMP002",
+  "employeeIds" : [ "EMP002" ],
+  "budget" : 80000.0,
+  "location" : "Piso 1",
+  "employeeCount" : 1,
+  "empty" : false
+}, {
+  "departmentId" : "IT",
+  "name" : "Tecnología",
+  "description" : "Departamento de Tecnología de la Información",
+  "managerId" : "EMP001",
+  "employeeIds" : [ "EMP001" ],
+  "budget" : 150000.0,
+  "location" : "Piso 3",
+  "employeeCount" : 1,
+  "empty" : false
+}, {
+  "departmentId" : "SALES",
+  "name" : "Ventas",
+  "description" : "Departamento de Ventas y Marketing",
+  "managerId" : null,
+  "employeeIds" : [ "EMP003" ],
+  "budget" : 120000.0,
+  "location" : "Piso 2",
+  "employeeCount" : 1,
+  "empty" : false
+} ]
